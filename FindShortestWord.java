@@ -12,7 +12,7 @@ public class FindShortestWord {
 
 		String sent = sc.nextLine();
 
-		String shortestWord;
+		String shortestWord = null;
 
 		int count = Integer.MAX_VALUE;
 		int length;
@@ -30,9 +30,9 @@ public class FindShortestWord {
 			if (length < count) {
 				shortestWord = word;
 				count = length;
-				System.out.println("shortestWord : " + shortestWord);
+				
 			}
 		}
-
+        System.out.println("shortestWord : " + shortestWord);
 	}
 }
