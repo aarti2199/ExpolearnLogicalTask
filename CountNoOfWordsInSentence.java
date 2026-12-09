@@ -13,7 +13,8 @@ public class CountNoOfWordsInSentence {
 		String str = sc.nextLine();
 		
 		int count = 0;
-		
+
+		if(!str.isEmpty()) {
 		String[] words = str.split(" ");
 		
 		for(String word : words) {
@@ -21,7 +22,9 @@ public class CountNoOfWordsInSentence {
 		}
 		
 		System.out.println("Total Number Of Words Are : " + count);
-		
+		}else
+			System.out.println("String is Empty.");
+
 
 	}
 }
